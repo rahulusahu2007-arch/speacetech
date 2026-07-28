@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0.5), rgba(0,0,0,0.5)), url(1.webp);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: left;
+}
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+.logo{
+    color: #ff7200;
+    font-size: 35px;
+    font-family: Arial;
+    padding-left: 10px;
+    float: left;
+    padding-top: 10px;
+}
+
+.menu a{
+    color:#ffff;
+    font-family: sans-serif;
+    text-decoration: none;
+    width: 200px;
+    float: right;
+    height: 7px;
+    align-items: center;
+    list-style: none;
+    display: flex;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+    font-size: 20px;
+    transition: ease 0.5s;
+
+}
+
+.menu a:hover{
+    color: #ff7200;
+    font-size: 21px;
+    text-decoration: underline;
+    
+}
